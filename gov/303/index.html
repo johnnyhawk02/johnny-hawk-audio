@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install 303 Circuit Model · Johnny Hawk Audio (plain version)</title>
+<meta name="description" content="How to install 303 Circuit Model, a free plug-in by Johnny Hawk, on Mac, Windows and Linux.">
+<meta name="theme-color" content="#0b0c0c">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="/gov/gov.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="width">
+    <a class="name" href="/gov/">Johnny Hawk Audio</a>
+    <nav aria-label="Menu"><ul>
+      <li><a href="/gov/#products">Products</a></li>
+      <li><a href="mailto:hello@johnnyhawk.org">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<div class="width banner">
+  <p><strong class="tag">Plain</strong><span>This is the plain version of the site. You can <a href="/">go back to the pink one</a>.</span></p>
+</div>
+<nav class="crumbs width" aria-label="Breadcrumb"><ol><li><a href="/gov/">Home</a></li><li><a href="/gov/#products">Products</a></li><li aria-current="page">303 Circuit Model</li></ol></nav>
+<main class="width" id="main">
+<span class="caption">Bass synth <strong class="tag yellow">Early taster</strong></span>
+<h1>Install 303 Circuit Model</h1>
+<p class="lead measure">303 Circuit Model is a free acid bass synth, modelled part by part from the original 1982 bass line circuit. This page shows you how to put it into your music software, one step at a time. You do not need any experience.</p>
+<div class="inset measure"><p>Want to hear it first? It runs in your web browser, with nothing to install.</p>
+<a class="btn start" href="https://303.johnnyhawk.org" target="_blank" rel="noopener" style="margin-bottom:0">Play 303 Circuit Model in your browser <svg width="17.5" height="19" viewBox="0 0 33 40" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"/></svg></a></div>
+<p>303 Circuit Model has its own guide: <a href="/303/guide/">Read the 303 Circuit Model guide</a>.</p>
+<h2 class="section" id="install">Install it on your computer</h2>
+<div class="note-banner" id="detected" role="region" aria-labelledby="detected-title" hidden><h3 class="head" id="detected-title">Your computer</h3><div class="body"><p></p></div></div>
+<div class="tabs" data-tabs>
+  <h3 class="tabs-title">Contents</h3>
+  <ul class="tabs-list"><li><a href="#mac">Mac</a></li><li><a href="#windows">Windows</a></li><li><a href="#linux">Linux</a></li></ul>
+  <section class="tabs-panel" id="mac"><h3 class="l">Mac</h3><ol class="list steps"><li>Open Terminal. Press <kbd>Cmd</kbd> + <kbd>Space</kbd>, type <b>Terminal</b> and press <kbd>Return</kbd>.</li><li>Select <b>Copy command</b> below, click in the Terminal window and paste with <kbd>Cmd</kbd> + <kbd>V</kbd>.<div class="cmd"><pre>curl -fsSL https://github.com/johnnyhawk02/tb303-circuit-model/releases/latest/download/install.sh | bash</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Return</kbd>. You&rsquo;ll see &ldquo;Downloading 303 Circuit Model...&rdquo;. Nothing needs typing and no password is asked for.</li><li>When it says &ldquo;Done.&rdquo;, close Terminal and rescan plug-ins in your music software.</li></ol><details><summary><span>What this does</span></summary><div class="details-text"><p>It downloads the plug-in and copies <code>303 Circuit Model.vst3</code> into <code>~/Library/Audio/Plug-Ins/VST3</code> and <code>303 Circuit Model.component</code> into <code>~/Library/Audio/Plug-Ins/Components</code>. Nothing else on your Mac is changed. Running it again is safe; it updates to the newest version.</p></div></details></section><section class="tabs-panel" id="windows"><h3 class="l">Windows</h3><ol class="list steps"><li>Open PowerShell. Select <b>Start</b>, type <b>PowerShell</b> and press <kbd>Enter</kbd>. Do not choose &ldquo;Run as administrator&rdquo;; the installer asks for permission itself.</li><li>Select <b>Copy command</b> below, then right-click inside the PowerShell window to paste (or press <kbd>Ctrl</kbd> + <kbd>V</kbd>).<div class="cmd"><pre>irm https://github.com/johnnyhawk02/tb303-circuit-model/releases/latest/download/install.ps1 | iex</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Enter</kbd>.</li><li>When Windows asks &ldquo;Do you want to allow this app to make changes to your device?&rdquo;, select <b>Yes</b>.</li><li>When it says &ldquo;Done.&rdquo;, close PowerShell and rescan plug-ins in your music software.</li></ol><details><summary><span>What this does</span></summary><div class="details-text"><p>It downloads the plug-in and copies <code>303 Circuit Model.vst3</code> into <code>C:\Program Files\Common Files\VST3</code>, the folder every DAW looks in. That folder is shared by the whole computer, which is why Windows asks for permission once.</p></div></details><div class="inset"><p>The plug-in&rsquo;s screen needs the Microsoft Edge WebView2 Runtime. Windows 11 and up-to-date Windows 10 already have it. If yours does not, the installer tells you, and you can <a href="https://developer.microsoft.com/microsoft-edge/webview2/">get WebView2 free from Microsoft</a> (choose the Evergreen Bootstrapper).</p></div></section><section class="tabs-panel" id="linux"><h3 class="l">Linux</h3><ol class="list steps"><li>Open your terminal app. On many systems <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> opens it.</li><li>Select <b>Copy command</b> below and paste into the terminal with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>.<div class="cmd"><pre>curl -fsSL https://github.com/johnnyhawk02/tb303-circuit-model/releases/latest/download/install.sh | bash</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Enter</kbd>.</li><li>If it says WebKitGTK is missing, run the command it prints. When it says &ldquo;Done.&rdquo;, rescan plug-ins in your music software.</li></ol><details><summary><span>What this does</span></summary><div class="details-text"><p>It downloads the plug-in and copies <code>303 Circuit Model.vst3</code> into <code>~/.vst3</code>. Running it again is safe; it updates to the newest version.</p></div></details><p>The plug-in&rsquo;s screen needs WebKitGTK 4.1. If it&rsquo;s missing, install it:</p><dl class="summary"><div class="row"><dt>Debian or Ubuntu</dt><dd><code>sudo apt install libwebkit2gtk-4.1-0</code></dd></div><div class="row"><dt>Fedora</dt><dd><code>sudo dnf install webkit2gtk4.1</code></dd></div><div class="row"><dt>Arch</dt><dd><code>sudo pacman -S webkit2gtk-4.1</code></dd></div></dl></section>
+</div>
+<h2 class="section">Find it in your music software</h2>
+<p>After installing, your music software has to rescan its plug-ins before it shows 303 Circuit Model.</p>
+<dl class="summary"><div class="row"><dt>Ableton Live</dt><dd>Settings &gt; Plug-ins, turn on &ldquo;Use VST3 Plug-in System Folders&rdquo;, then select Rescan.</dd></div><div class="row"><dt>Logic Pro or GarageBand</dt><dd>(Mac only) Look under Audio Units &gt; 303 Circuit. If it isn&rsquo;t there, restart Logic.</dd></div><div class="row"><dt>FL Studio</dt><dd>Options &gt; Manage plugins &gt; Find plugins.</dd></div><div class="row"><dt>Reaper</dt><dd>Options &gt; Preferences &gt; Plug-ins &gt; VST &gt; Re-scan.</dd></div><div class="row"><dt>Bitwig, Cubase, Studio One and others</dt><dd>Rescan plug-ins, or restart the software.</dd></div></dl><p>303 Circuit Model is an <b>instrument</b>, so put it on an instrument or MIDI track.</p>
+<div class="section"><h2>Why a command and not a normal download?</h2><p class="measure">The plug-in is free, and it is not notarised by Apple. A Mac blocks un-notarised plug-ins downloaded in a web browser and says they are &ldquo;damaged&rdquo;. Downloaded with the command, it is not blocked. The command only downloads the plug-in and copies it into the plug-in folder.</p><h2 class="section">Updating</h2><p>Run the same install command again. It replaces the plug-in with the newest version.</p><h2 class="section">Uninstalling</h2><h3>Mac and Linux</h3><p>Open Terminal, paste this and press Enter:</p><div class="cmd"><pre>curl -fsSL https://github.com/johnnyhawk02/tb303-circuit-model/releases/latest/download/install.sh | bash -s -- --uninstall</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Removes the plug-in</span></div></div><h3>Windows</h3><p>In File Explorer, delete this folder. Windows asks for permission; select <b>Continue</b>.</p><div class="cmd"><pre>C:\Program Files\Common Files\VST3\303 Circuit Model.vst3</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Folder to delete</span></div></div><h3>Your presets</h3><p>Your presets are kept in these folders. To remove them too, delete the folder.</p><dl class="summary"><div class="row"><dt>Mac</dt><dd><code>~/Library/Application Support/303 Circuit Model</code></dd></div><div class="row"><dt>Windows</dt><dd><code>%APPDATA%\303 Circuit Model</code></dd></div><div class="row"><dt>Linux</dt><dd><code>~/.config/303 Circuit Model</code></dd></div></dl></div>
+<h2 class="section">If something goes wrong</h2>
+<div class="details-group"><details><summary><span>Nothing shows up in my music software</span></summary><div class="details-text"><p>Make sure your DAW is 64-bit and scans the standard VST3 folder, then rescan. If it still is not there, restart the DAW.</p></div></details><details><summary><span>The plug-in window is blank</span></summary><div class="details-text"><p>On Windows, install the WebView2 Runtime (Evergreen Bootstrapper). On Linux, install WebKitGTK 4.1 (the commands are in the Linux steps).</p></div></details><details><summary><span>My Mac says it&rsquo;s damaged</span></summary><div class="details-text"><p>You downloaded it in a web browser. Use the Terminal command instead; it is not blocked.</p></div></details><details><summary><span>&ldquo;command not found: curl&rdquo; (Linux)</span></summary><div class="details-text"><p>Install curl with your system&rsquo;s package manager, then run the install command again.</p></div></details><details><summary><span>Still stuck?</span></summary><div class="details-text"><p>Email <a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a> and say which computer you have, which music software, and what happened.</p></div></details></div>
+<hr>
+<p class="small secondary measure">303 Circuit Model is free software under the GNU AGPL v3, with no warranty. Email for the source code. Not affiliated with or endorsed by Roland, Behringer or the makers of any gear it is modelled on.</p>
+
+</main>
+<footer class="footer">
+  <div class="width">
+    <div class="meta">
+      <h2>Support links</h2>
+      <ul>
+        <li><a href="/gov/#products">Products</a></li>
+        <li><a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a></li>
+        <li><a href="/">Pink version</a></li>
+      </ul>
+      <p>An independent site by Johnny Hawk. Not a government service. Styled after the open-source GOV.UK Design System (MIT licence).</p>
+    </div>
+    <p class="copy">&copy; 2026 Johnny Hawk Audio</p>
+  </div>
+</footer>
+<script src="/gov/gov.js?v=1"></script>
+</body>
+</html>

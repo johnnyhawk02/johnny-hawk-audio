@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install Dipogon · Johnny Hawk Audio (plain version)</title>
+<meta name="description" content="How to install Dipogon, a free plug-in by Johnny Hawk, on Mac, Windows and Linux.">
+<meta name="theme-color" content="#0b0c0c">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="/gov/gov.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="width">
+    <a class="name" href="/gov/">Johnny Hawk Audio</a>
+    <nav aria-label="Menu"><ul>
+      <li><a href="/gov/#products">Products</a></li>
+      <li><a href="mailto:hello@johnnyhawk.org">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<div class="width banner">
+  <p><strong class="tag">Plain</strong><span>This is the plain version of the site. You can <a href="/">go back to the pink one</a>.</span></p>
+</div>
+<nav class="crumbs width" aria-label="Breadcrumb"><ol><li><a href="/gov/">Home</a></li><li><a href="/gov/#products">Products</a></li><li aria-current="page">Dipogon</li></ol></nav>
+<main class="width" id="main">
+<span class="caption">Percussion synth</span>
+<h1>Install Dipogon</h1>
+<p class="lead measure">A percussion synth where every key on the keyboard holds its own drum sound. Roll new sounds, glide and morph from key to key, and shape the whole kit with 8 macro knobs.</p>
+<div class="inset measure"><p>Want to hear it first? It runs in your web browser, with nothing to install.</p>
+<a class="btn start" href="https://dipogon.johnnyhawk.org" target="_blank" rel="noopener" style="margin-bottom:0">Play Dipogon in your browser <svg width="17.5" height="19" viewBox="0 0 33 40" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"/></svg></a></div>
+<p>Dipogon has its own guide: <a href="/dipogon/">More about Dipogon</a>.</p>
+<h2 class="section" id="install">Install it on your computer</h2>
+<div class="note-banner" id="detected" role="region" aria-labelledby="detected-title" hidden><h3 class="head" id="detected-title">Your computer</h3><div class="body"><p></p></div></div>
+<div class="tabs" data-tabs>
+  <h3 class="tabs-title">Contents</h3>
+  <ul class="tabs-list"><li><a href="#mac">Mac</a></li><li><a href="#windows">Windows</a></li><li><a href="#linux">Linux</a></li></ul>
+  <section class="tabs-panel" id="mac"><h3 class="l">Mac</h3><ol class="list steps"><li>Open Terminal. Press <kbd>Cmd</kbd> + <kbd>Space</kbd>, type <b>Terminal</b> and press <kbd>Return</kbd>.</li><li>Select <b>Copy command</b> below, click in the Terminal window and paste with <kbd>Cmd</kbd> + <kbd>V</kbd>.<div class="cmd"><pre>curl -fsSL https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/install.sh | bash</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Return</kbd>. It installs the VST3, the AU and the app.</li><li>Rescan plug-ins in your music software. Run the command again any time to update.</li></ol><details><summary><span>Why Terminal and not a download?</span></summary><div class="details-text"><p>The plugin is not signed by Apple, so if you download it in a browser, macOS blocks it. Fetched from Terminal it installs without any fuss. The script is short, so <a href="https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/install.sh">read it first</a> if you like.</p></div></details></section><section class="tabs-panel" id="windows"><h3 class="l">Windows</h3><p><strong class="tag yellow">Beta</strong> The Windows build is brand new.</p><ul class="list"><li><a href="https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/Dipogon-windows-vst3.zip">Dipogon VST3 for Windows (zip)</a></li><li><a href="https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/Dipogon-windows-app.zip">Dipogon app for Windows (zip)</a></li></ul><ol class="list steps"><li>Download the VST3 zip and unzip it.</li><li>Put the <code>Dipogon.vst3</code> folder in <code>C:\Program Files\Common Files\VST3</code>.</li><li>Rescan plug-ins in your music software.</li></ol><div class="warning"><span class="icon" aria-hidden="true">!</span><strong class="text"><span style="position:absolute;left:-9999px">Warning</span>Windows may warn that it&rsquo;s from an unknown publisher. Select More info, then Run anyway.</strong></div></section><section class="tabs-panel" id="linux"><h3 class="l">Linux</h3><p><strong class="tag yellow">Beta</strong> The Linux build is brand new.</p><ul class="list"><li><a href="https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/Dipogon-linux-vst3.zip">Dipogon VST3 for Linux (zip)</a></li><li><a href="https://github.com/johnnyhawk02/lxr-afx/releases/download/plugin-latest/Dipogon-linux-app.zip">Dipogon app for Linux (zip)</a></li></ul><ol class="list steps"><li>Download the VST3 zip.</li><li>Unzip it into <code>~/.vst3</code>.</li><li>Rescan plug-ins in your music software.</li></ol><p>It needs WebKitGTK. On Debian or Ubuntu: <code>sudo apt install libwebkit2gtk-4.1-0</code></p></section>
+</div>
+<h2 class="section">Find it in your music software</h2>
+<p>After installing, your music software has to rescan its plug-ins before it shows Dipogon.</p>
+<dl class="summary"><div class="row"><dt>Ableton Live</dt><dd>Settings &gt; Plug-ins, turn on &ldquo;Use VST3 Plug-in System Folders&rdquo;, then select Rescan.</dd></div><div class="row"><dt>Logic Pro or GarageBand</dt><dd>(Mac only) Look under Audio Units &gt; Dipogon. If it isn&rsquo;t there, restart Logic.</dd></div><div class="row"><dt>FL Studio</dt><dd>Options &gt; Manage plugins &gt; Find plugins.</dd></div><div class="row"><dt>Reaper</dt><dd>Options &gt; Preferences &gt; Plug-ins &gt; VST &gt; Re-scan.</dd></div><div class="row"><dt>Bitwig, Cubase, Studio One and others</dt><dd>Rescan plug-ins, or restart the software.</dd></div></dl><p>Dipogon is an <b>instrument</b>, so put it on an instrument or MIDI track.</p>
+<div class="section"><h2>Free and open source</h2><p class="measure">Dipogon is built on the Sonic Potions LXR drum synth engine and is released under the GPL.</p><ul class="list"><li><a href="https://github.com/johnnyhawk02/lxr-afx">Dipogon source code</a></li><li><a href="https://github.com/johnnyhawk02/lxr-afx/releases/tag/plugin-latest">Latest plugin release</a></li></ul></div>
+<h2 class="section">If something goes wrong</h2>
+<div class="details-group"><details><summary><span>Something went wrong on Windows or Linux</span></summary><div class="details-text"><p>Those builds have not been tried in many DAWs yet. Email <a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a> and say which computer and DAW you have.</p></div></details><details><summary><span>Still stuck?</span></summary><div class="details-text"><p>Email <a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a> and say which computer you have, which music software, and what happened.</p></div></details></div>
+<hr>
+<p class="small secondary measure">Dipogon is free software under the GPL, with no warranty.</p>
+
+</main>
+<footer class="footer">
+  <div class="width">
+    <div class="meta">
+      <h2>Support links</h2>
+      <ul>
+        <li><a href="/gov/#products">Products</a></li>
+        <li><a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a></li>
+        <li><a href="/">Pink version</a></li>
+      </ul>
+      <p>An independent site by Johnny Hawk. Not a government service. Styled after the open-source GOV.UK Design System (MIT licence).</p>
+    </div>
+    <p class="copy">&copy; 2026 Johnny Hawk Audio</p>
+  </div>
+</footer>
+<script src="/gov/gov.js?v=1"></script>
+</body>
+</html>

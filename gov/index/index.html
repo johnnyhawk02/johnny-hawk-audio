@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install Index · Johnny Hawk Audio (plain version)</title>
+<meta name="description" content="How to install Index, a free plug-in by Johnny Hawk, on Mac, Windows and Linux.">
+<meta name="theme-color" content="#0b0c0c">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="/gov/gov.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header">
+  <div class="width">
+    <a class="name" href="/gov/">Johnny Hawk Audio</a>
+    <nav aria-label="Menu"><ul>
+      <li><a href="/gov/#products">Products</a></li>
+      <li><a href="mailto:hello@johnnyhawk.org">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+<div class="width banner">
+  <p><strong class="tag">Plain</strong><span>This is the plain version of the site. You can <a href="/">go back to the pink one</a>.</span></p>
+</div>
+<nav class="crumbs width" aria-label="Breadcrumb"><ol><li><a href="/gov/">Home</a></li><li><a href="/gov/#products">Products</a></li><li aria-current="page">Index</li></ol></nav>
+<main class="width" id="main">
+<span class="caption">Synth</span>
+<h1>Install Index</h1>
+<p class="lead measure">Index is a free synth plug-in. It has five kinds of oscillator: wavetable, granular, FM, modal (struck and bowed resonators) and a wavefolding complex oscillator. On top of those sit filters, a full effects chain, eight macros and drag-and-drop modulation. Index ships with almost no presets on purpose. Press Random and it builds a new sound for you, as a bass, lead, pad, keys, pluck, rhythm or FX. Keep the ones you like.</p>
+
+<h2 class="section" id="install">Install it on your computer</h2>
+<div class="note-banner" id="detected" role="region" aria-labelledby="detected-title" hidden><h3 class="head" id="detected-title">Your computer</h3><div class="body"><p></p></div></div>
+<div class="tabs" data-tabs>
+  <h3 class="tabs-title">Contents</h3>
+  <ul class="tabs-list"><li><a href="#mac">Mac</a></li><li><a href="#windows">Windows</a></li><li><a href="#linux">Linux</a></li></ul>
+  <section class="tabs-panel" id="mac"><h3 class="l">Mac</h3><ol class="list steps"><li>Open Terminal. Press <kbd>Cmd</kbd> + <kbd>Space</kbd>, type <b>Terminal</b> and press <kbd>Return</kbd>.</li><li>Select <b>Copy command</b> below, click in the Terminal window and paste with <kbd>Cmd</kbd> + <kbd>V</kbd>.<div class="cmd"><pre>curl -fsSL https://index.johnnyhawk.org/install.sh | sh</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Return</kbd> and wait for it to finish.</li><li>Rescan plug-ins in your music software.</li></ol></section><section class="tabs-panel" id="windows"><h3 class="l">Windows</h3><ol class="list steps"><li>Open PowerShell. Select <b>Start</b>, type <b>PowerShell</b> and press <kbd>Enter</kbd>.</li><li>Select <b>Copy command</b> below, then right-click inside the PowerShell window to paste (or press <kbd>Ctrl</kbd> + <kbd>V</kbd>).<div class="cmd"><pre>powershell -c &quot;irm https://index.johnnyhawk.org/install.ps1 | iex&quot;</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Enter</kbd> and wait for it to finish.</li><li>Rescan plug-ins in your music software.</li></ol></section><section class="tabs-panel" id="linux"><h3 class="l">Linux</h3><ol class="list steps"><li>Open your terminal app. On many systems <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> opens it.</li><li>Select <b>Copy command</b> below and paste into the terminal with <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>.<div class="cmd"><pre>curl -fsSL https://index.johnnyhawk.org/install.sh | sh</pre><div class="bar"><button type="button" class="btn secondary-btn">Copy command</button><span class="label">Paste it into the window and press Enter</span></div></div></li><li>Press <kbd>Enter</kbd> and wait for it to finish.</li><li>Rescan plug-ins in your music software.</li></ol><p>The plug-in&rsquo;s screen needs WebKitGTK 4.1. If it&rsquo;s missing, install it:</p><dl class="summary"><div class="row"><dt>Debian or Ubuntu</dt><dd><code>sudo apt install libwebkit2gtk-4.1-0</code></dd></div><div class="row"><dt>Fedora</dt><dd><code>sudo dnf install webkit2gtk4.1</code></dd></div><div class="row"><dt>Arch</dt><dd><code>sudo pacman -S webkit2gtk-4.1</code></dd></div></dl></section>
+</div>
+<h2 class="section">Find it in your music software</h2>
+<p>After installing, your music software has to rescan its plug-ins before it shows Index.</p>
+<dl class="summary"><div class="row"><dt>Ableton Live</dt><dd>Settings &gt; Plug-ins, turn on &ldquo;Use VST3 Plug-in System Folders&rdquo;, then select Rescan.</dd></div><div class="row"><dt>FL Studio</dt><dd>Options &gt; Manage plugins &gt; Find plugins.</dd></div><div class="row"><dt>Reaper</dt><dd>Options &gt; Preferences &gt; Plug-ins &gt; VST &gt; Re-scan (CLAP plug-ins are listed too).</dd></div><div class="row"><dt>Bitwig</dt><dd>Index shows up as a CLAP or VST3 plug-in. If not, restart Bitwig.</dd></div><div class="row"><dt>Cubase, Studio One and others</dt><dd>Rescan plug-ins, or restart the software.</dd></div></dl><p>Index is an <b>instrument</b>, so put it on an instrument or MIDI track. It is VST3 and CLAP only, so Logic and GarageBand (which need AU) do not load it.</p>
+<div class="section"><h2>Updating</h2><p>Run the same install command again to get the newest version.</p></div>
+<h2 class="section">If something goes wrong</h2>
+<div class="details-group"><details><summary><span>Nothing shows up in my music software</span></summary><div class="details-text"><p>Rescan plug-ins. If it still is not there, restart the music software.</p></div></details><details><summary><span>The plug-in window is blank (Linux)</span></summary><div class="details-text"><p>Install WebKitGTK 4.1 (the commands are in the Linux steps).</p></div></details><details><summary><span>Still stuck?</span></summary><div class="details-text"><p>Email <a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a> and say which computer you have, which music software, and what happened.</p></div></details></div>
+<hr>
+<p class="small secondary measure">Index is free, with no warranty.</p>
+
+</main>
+<footer class="footer">
+  <div class="width">
+    <div class="meta">
+      <h2>Support links</h2>
+      <ul>
+        <li><a href="/gov/#products">Products</a></li>
+        <li><a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a></li>
+        <li><a href="/">Pink version</a></li>
+      </ul>
+      <p>An independent site by Johnny Hawk. Not a government service. Styled after the open-source GOV.UK Design System (MIT licence).</p>
+    </div>
+    <p class="copy">&copy; 2026 Johnny Hawk Audio</p>
+  </div>
+</footer>
+<script src="/gov/gov.js?v=1"></script>
+</body>
+</html>

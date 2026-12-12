@@ -271,11 +271,40 @@ P.append(dict(
     licence="Shyoy is free, with no warranty.",
 ))
 
+# Index
+I_SH = "curl -fsSL https://index.johnnyhawk.org/install.sh | sh"
+I_PS = 'powershell -c "irm https://index.johnnyhawk.org/install.ps1 | iex"'
+P.append(dict(
+    slug="index", name="Index", short="Index", kind="Synth", tag=None, play=None,
+    blurb="A synth with five kinds of oscillator: wavetable, granular, FM, modal (struck and bowed resonators) and a wavefolding complex oscillator. It ships with almost no presets on purpose. Press Random and it builds a new sound for you. Free as a VST3 or CLAP plug-in for Mac, Windows and Linux.",
+    formats="VST3 and CLAP plug-in", runs="Mac, Windows, Linux",
+    lead="Index is a free synth plug-in. It has five kinds of oscillator: wavetable, granular, FM, modal (struck and bowed resonators) and a wavefolding complex oscillator. On top of those sit filters, a full effects chain, eight macros and drag-and-drop modulation. Index ships with almost no presets on purpose. Press Random and it builds a new sound for you, as a bass, lead, pad, keys, pluck, rhythm or FX. Keep the ones you like.",
+    guide=None,
+    tabs=[
+        ("mac", "Mac", steps([MAC_OPEN, MAC_PASTE + cmd(I_SH), "Press <kbd>Return</kbd> and wait for it to finish.", "Rescan plug-ins in your music software."])),
+        ("windows", "Windows", steps(["Open PowerShell. Select <b>Start</b>, type <b>PowerShell</b> and press <kbd>Enter</kbd>.",
+             WIN_PASTE + cmd(I_PS), "Press <kbd>Enter</kbd> and wait for it to finish.", "Rescan plug-ins in your music software."])),
+        ("linux", "Linux", steps([LIN_OPEN, LIN_PASTE + cmd(I_SH), "Press <kbd>Enter</kbd> and wait for it to finish.", "Rescan plug-ins in your music software."]) + WEBKIT),
+    ],
+    daws=summary([
+        ("Ableton Live", "Settings &gt; Plug-ins, turn on &ldquo;Use VST3 Plug-in System Folders&rdquo;, then select Rescan."),
+        ("FL Studio", "Options &gt; Manage plugins &gt; Find plugins."),
+        ("Reaper", "Options &gt; Preferences &gt; Plug-ins &gt; VST &gt; Re-scan (CLAP plug-ins are listed too)."),
+        ("Bitwig", "Index shows up as a CLAP or VST3 plug-in. If not, restart Bitwig."),
+        ("Cubase, Studio One and others", "Rescan plug-ins, or restart the software."),
+    ]) + '<p>Index is an <b>instrument</b>, so put it on an instrument or MIDI track. It is VST3 and CLAP only, so Logic and GarageBand (which need AU) do not load it.</p>',
+    extra='<h2>Updating</h2><p>Run the same install command again to get the newest version.</p>',
+    trouble=[("Nothing shows up in my music software", "<p>Rescan plug-ins. If it still is not there, restart the music software.</p>"),
+             ("The plug-in window is blank (Linux)", "<p>Install WebKitGTK 4.1 (the commands are in the Linux steps).</p>")],
+    licence="Index is free, with no warranty.",
+))
+
 # ---------------------------------------------------------------- front page
 cards = []
 for p in P:
     tag = f' <strong class="tag {p["tag"][1]}">{p["tag"][0]}</strong>' if p["tag"] else ""
     guide = f'<a href="{p["guide"][1]}">{p["guide"][0]}</a>' if p["guide"] else ""
+    play = f'<a class="btn" href="{p["play"]}" target="_blank" rel="noopener">Play in your browser</a>\n      ' if p["play"] else ""
     cards.append(f'''<div class="card" id="{p["slug"]}">
   <div class="card-title-wrap">
     <h3 class="card-title">{E(p["name"])}{tag}</h3>
@@ -285,8 +314,7 @@ for p in P:
     {summary([("Type", p["kind"]), ("Formats", p["formats"]), ("Runs on", p["runs"]), ("Cost", "Free")])}
     <p>{p["blurb"]}</p>
     <div class="btn-group">
-      <a class="btn" href="{p["play"]}" target="_blank" rel="noopener">Play in your browser</a>
-      <a class="btn secondary-btn" href="/gov/{p["slug"]}/">How to install</a>
+      {play}<a class="btn{" secondary-btn" if p["play"] else ""}" href="/gov/{p["slug"]}/">How to install</a>
       {guide}
     </div>
   </div>
@@ -309,12 +337,13 @@ for p in P:
     guide = f'<p>{p["short"]} has its own guide: <a href="{p["guide"][1]}">{p["guide"][0]}</a>.</p>' if p["guide"] else ""
     trouble = '<div class="details-group">' + "".join(details(q, a) for q, a in p["trouble"]) + details("Still stuck?", '<p>Email <a href="mailto:hello@johnnyhawk.org">hello@johnnyhawk.org</a> and say which computer you have, which music software, and what happened.</p>') + "</div>"
     tag = f' <strong class="tag {p["tag"][1]}">{p["tag"][0]}</strong>' if p["tag"] else ""
+    tryit = f'''<div class="inset measure"><p>Want to hear it first? It runs in your web browser, with nothing to install.</p>
+<a class="btn start" href="{p["play"]}" target="_blank" rel="noopener" style="margin-bottom:0">Play {E(p["short"])} in your browser {ARROW}</a></div>
+''' if p["play"] else ""
     body = f'''<span class="caption">{E(p["kind"])}{tag}</span>
 <h1>Install {E(p["short"])}</h1>
 <p class="lead measure">{p["lead"]}</p>
-<div class="inset measure"><p>Want to hear it first? It runs in your web browser, with nothing to install.</p>
-<a class="btn start" href="{p["play"]}" target="_blank" rel="noopener" style="margin-bottom:0">Play {E(p["short"])} in your browser {ARROW}</a></div>
-{guide}
+{tryit}{guide}
 <h2 class="section" id="install">Install it on your computer</h2>
 <div class="note-banner" id="detected" role="region" aria-labelledby="detected-title" hidden><h3 class="head" id="detected-title">Your computer</h3><div class="body"><p></p></div></div>
 <div class="tabs" data-tabs>
